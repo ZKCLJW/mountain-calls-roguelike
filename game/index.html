@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  html,body{margin:0;background:#0b0f14;color:#d8e2ec;font-family:ui-monospace,Menlo,Consolas,monospace}
+  #wrap{max-width:1240px;margin:0 auto;padding:14px 18px}
+  h1{font-size:26px;margin:2px 0 2px;letter-spacing:1px;color:#f2c14e}
+  .sub{color:#9fb3c8;font-size:14px;margin-bottom:10px}
+  #layout{display:flex;gap:16px;align-items:flex-start}
+  #map{background:#10161f;border:2px solid #33506e;border-radius:8px;padding:10px 12px;
+       font-size:19px;line-height:1.08;white-space:pre;letter-spacing:2px}
+  #side{flex:1;min-width:300px}
+  .panel{background:#121a26;border:1px solid #2c4258;border-radius:8px;padding:10px 14px;margin-bottom:10px}
+  .panel h2{font-size:15px;margin:0 0 6px;color:#7fd1ff;letter-spacing:1px}
+  .panel div{font-size:15px;line-height:1.45}
+  #choice{border-color:#f2c14e;background:#1d1a10}
+  #choice h2{color:#f2c14e}
+  #log div{color:#b7c9da;font-size:14px}
+  .keys{color:#8fa6bb;font-size:13px;line-height:1.5}
+  b.hp{color:#ff7b72} b.ok{color:#7ee787} b.warn{color:#f2c14e}
+  #credits{color:#7d93a9;font-size:12px;margin-top:4px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <h1>^ WHEN THE MOUNTAIN CALLS ^</h1>
+  <div class="sub">An ASCII roguelike of gear, clues and a pass that changes behind you. One @, nine regions, one quest per seed.</div>
+  <div id="layout">
+    <div id="map" aria-label="game map"></div>
+    <div id="side">
+      <div class="panel" id="status"></div>
+      <div class="panel" id="quest"></div>
+      <div class="panel" id="choice"></div>
+      <div class="panel" id="log"></div>
+      <div class="keys">Move: arrows / WASD / HJKL &nbsp; Wait: . &nbsp; Encounter: 1 Strike · 2 Brace · 3 Throw ration · 4 Gear trick · F Flee<br>
+      Pick up gear by stepping on it. N = new seed · R = restart seed. Death ends the run.</div>
+      <div id="credits">Credits: all ASCII art and code original to this entry (no external asset packs used); no libraries.</div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
